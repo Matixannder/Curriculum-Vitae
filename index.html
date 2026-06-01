@@ -8,82 +8,63 @@
 </head>
 <body>
   <header class="header">
-    <h1 class="name">Your Name</h1>
-    <p class="tagline">Aspiring Software Engineer</p>
-    <p class="contact">Email: <a href="mailto:you@example.com">you@example.com</a> | Phone: 123‑456‑7890</p>
+    <h1 class="name">Matías Alarcón</h1>
+    <p class="tagline">FullStack Software Developer</p>
+    <p class="contact"><a href="#">matias.alarconn.go@gmail.com</a> | +56 9 3675 1788</p>
   </header>
 
   <main class="content">
     <section class="about">
-      <h2>About Me</h2>
-      <p>This is the first curriculum vitae that I do to get into software engineering. I have completed several courses and built projects using Java, Typescript, HTML, CSS and Python.</p>
+      <h2>Sobre mi</h2>
+      <p>Desarrollador FullStack certificado y con amplio conocimiento en Java
+      junto con tecnologias web adyacentes al area (Typescript, HTML y CSS).
+      Experiencia real desarrollando proyectos, junto con un importante abanico
+      de habilidades transversales que me permiten desenvolverme efectivamente
+      dentro de un equipo de desarrollo.
+      </p>
     </section>
 
     <section class="skills">
-      <h2>Skills</h2>
+      <h2>Habilidades</h2>
       <ul class="skill-list">
-        <li>Languages: Java, Typescript, JavaScript, Python, C</li>
+        <li>Lenguajes: Java, Typescript, JavaScript, Python, C</li>
         <li>Web: HTML, CSS, React, Bootstrap, Express.js, Spring Boot</li>
-        <li>Databases: PostgreSQL, Redis</li>
-        <li>Tools: Git, Maven, npm</li>
+        <li>Bases de Datos: PostgreSQL, Redis</li>
+        <li>Herramientas: Git, Maven, NPM, Linux</li>
       </ul>
     </section>
 
     <section class="education">
-      <h2>Education</h2>
+      <h2>Educación</h2>
       <ul>
-        <li>Bootcamp – Software Engineering (2024‑2025)</li>
-        <li>Various online courses on Java, TypeScript, React, SpringBoot</li>
+        <li>Bootcamp Generation - Java FullStack (2026)</li>
       </ul>
     </section>
 
     <section class="projects">
-      <h2>Projects</h2>
-      <div class="project-filters">
-        <button class="filter-btn" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="web">Web</button>
-        <button class="filter-btn" data-filter="backend">Backend</button>
-        <button class="filter-btn" data-filter="c">C</button>
-      </div>
+      <h2>Proyectos</h2>
       <ul class="project-list">
         <li class="project-item" data-tags="web backend">
           <h3>WhatsApp Clone</h3>
-          <p>A full‑stack project that mirrors WhatsApp main features and design.</p>
+          <p>Un proyecto full‑stack que replica las principales funcionalidades y el diseño de WhatsApp.</p>
           <p class="stack">Stack: Typescript, React, HTML, CSS, Bootstrap, Redis, Postgres</p>
         </li>
         <li class="project-item" data-tags="web backend">
           <h3>Camping Reservations</h3>
-          <p>Full‑stack web application used to keep track of guests at a camping site.</p>
-          <p class="stack">Stack: Java, SpringBoot, React, Typescript, HTML, CSS</p>
+          <p>Aplicación web full‑stack utilizada para gestionar los huéspedes de un camping.</p>
+          <p class="stack">Stack: Java, SpringBoot, React, Typescript, HTML, CSS, Postgres</p>
         </li>
         <li class="project-item" data-tags="c backend">
           <h3>Webserver in C</h3>
-          <p>A simple HTTP server that manages requests from a web browser. Built for didactic purposes.</p>
+          <p>Un servidor HTTP simple escrito en C que maneja peticiones del navegador. Creado con fines didácticos.</p>
         </li>
       </ul>
     </section>
   </main>
 
   <footer class="footer">
-    <p>Portfolio: <a href="https://your-portfolio.example.com" target="_blank">your-portfolio.example.com</a></p>
+    <p>Para mas detalles sobre mis proyectos, visita mi <a href="#" target="_blank">Portafolio</a></p>
   </footer>
 
-  <script>
-    // Simple client‑side filter based on data-tags attribute
-    const btns = document.querySelectorAll('.filter-btn');
-    const items = document.querySelectorAll('.project-item');
-    btns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        const filter = btn.dataset.filter;
-        items.forEach(item => {
-          if (filter === 'all' || item.dataset.tags.includes(filter)) {
-            item.style.display = '';
-          } else {
-            item.style.display = 'none';
-          }
-        });
-      });
-    });
-  </script>
 </body>
 </html>

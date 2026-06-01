@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curriculum Vitae</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <h1 class="name">Your Name</h1>
+    <p class="tagline">Aspiring Software Engineer</p>
+    <p class="contact">Email: <a href="mailto:you@example.com">you@example.com</a> | Phone: 123‑456‑7890</p>
+  </header>
+
+  <main class="content">
+    <section class="about">
+      <h2>About Me</h2>
+      <p>This is the first curriculum vitae that I do to get into software engineering. I have completed several courses and built projects using Java, Typescript, HTML, CSS and Python.</p>
+    </section>
+
+    <section class="skills">
+      <h2>Skills</h2>
+      <ul class="skill-list">
+        <li>Languages: Java, Typescript, JavaScript, Python, C</li>
+        <li>Web: HTML, CSS, React, Bootstrap, Express.js, Spring Boot</li>
+        <li>Databases: PostgreSQL, Redis</li>
+        <li>Tools: Git, Maven, npm</li>
+      </ul>
+    </section>
+
+    <section class="education">
+      <h2>Education</h2>
+      <ul>
+        <li>Bootcamp – Software Engineering (2024‑2025)</li>
+        <li>Various online courses on Java, TypeScript, React, SpringBoot</li>
+      </ul>
+    </section>
+
+    <section class="projects">
+      <h2>Projects</h2>
+      <div class="project-filters">
+        <button class="filter-btn" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="backend">Backend</button>
+        <button class="filter-btn" data-filter="c">C</button>
+      </div>
+      <ul class="project-list">
+        <li class="project-item" data-tags="web backend">
+          <h3>WhatsApp Clone</h3>
+          <p>A full‑stack project that mirrors WhatsApp main features and design.</p>
+          <p class="stack">Stack: Typescript, React, HTML, CSS, Bootstrap, Redis, Postgres</p>
+        </li>
+        <li class="project-item" data-tags="web backend">
+          <h3>Camping Reservations</h3>
+          <p>Full‑stack web application used to keep track of guests at a camping site.</p>
+          <p class="stack">Stack: Java, SpringBoot, React, Typescript, HTML, CSS</p>
+        </li>
+        <li class="project-item" data-tags="c backend">
+          <h3>Webserver in C</h3>
+          <p>A simple HTTP server that manages requests from a web browser. Built for didactic purposes.</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Portfolio: <a href="https://your-portfolio.example.com" target="_blank">your-portfolio.example.com</a></p>
+  </footer>
+
+  <script>
+    // Simple client‑side filter based on data-tags attribute
+    const btns = document.querySelectorAll('.filter-btn');
+    const items = document.querySelectorAll('.project-item');
+    btns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+        items.forEach(item => {
+          if (filter === 'all' || item.dataset.tags.includes(filter)) {
+            item.style.display = '';
+          } else {
+            item.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>

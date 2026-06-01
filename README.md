@@ -18,3 +18,16 @@ filters.
 
 - Should I specify the projects I have made with the web stack (Typescript,
   HTML, CSS, React and Express.js)
+
+## Projects
+
+1. WhatsApp Clone: A fullstack project that mirrors Whatsapp main features and
+   design. (Stack: Typescript, React, HTML, CSS, Bootstrap, Redis, Postgres).
+
+2. Camping Reservations: Fullstack web application that is used to keep track of
+   the people that has come in into a camping site. (Stack: Java, SpringBoot,
+   React, Typescript, HTML and CSS)
+
+3. Webserver in C: A simple HTTP server that manage requests from web browser.
+   Made with didactic purposes
+   
